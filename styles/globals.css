@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-black text-gray-100 antialiased;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(155,92,255,0.06), transparent 10%),
+              linear-gradient(180deg, rgba(12,10,11,1), rgba(7,6,7,1));
+}
+
+.glass {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(6px) saturate(120%);
+  border: 1px solid rgba(255,255,255,0.04);
+}
